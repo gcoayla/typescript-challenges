@@ -20,8 +20,6 @@ type MergeInsertions<T> = T extends object
   ? { [K in keyof T]: MergeInsertions<T[K]> }
   : T
 
-type Alike<X, Y> = Equal<MergeInsertions<X>, MergeInsertions<Y>>
-
 type ExpectExtends<VALUE, EXPECTED> = EXPECTED extends VALUE ? true : false
 type ExpectValidArgs<
   FUNC extends (...args: any[]) => any,
