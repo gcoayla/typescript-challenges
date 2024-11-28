@@ -1,4 +1,4 @@
-import { Alike } from './template'
+import { Alike } from './util'
 
 declare const a: Chainable
 
