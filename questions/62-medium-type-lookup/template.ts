@@ -1,1 +1,1 @@
-export type LookUp<U, T> = any
+export type LookUp<T, U> = T extends { type: U } ? T : never

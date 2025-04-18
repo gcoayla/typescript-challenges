@@ -6,12 +6,3 @@ export type Merge<F, S> = {
   } extends infer O
   ? { [K in keyof O]: O[K] }
   : never
-type Foo = {
-  a: number
-  b: string
-}
-type Bar = {
-  b: number
-}
-
-type newMerge = Merge<Foo, Bar>
