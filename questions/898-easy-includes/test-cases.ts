@@ -2,7 +2,7 @@ import { Includes } from './template'
 
 type cases = [
   Expect<
-    Equal<Includes<['Kars', 'Esidisi', 'Wamuu', 'Santana'], 'Kars'>, true>
+    Equal<Includes<['Kars', 'Esidisi', 'Wamuu', 'Santana'], 'Esidisi'>, true>
   >,
   Expect<
     Equal<Includes<['Kars', 'Esidisi', 'Wamuu', 'Santana'], 'Dio'>, false>
