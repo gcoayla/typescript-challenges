@@ -1,12 +1,14 @@
-import { Alike } from './template'
+import { Chainable } from './template'
 
 declare const a: Chainable
 
-const result = a
+const result  = a
   .option('foo', 123)
   .option('bar', { value: 'Hello World' })
   .option('name', 'type-challenges')
   .get()
+
+result
 
 type cases = [Expect<Alike<typeof result, Expected>>]
 
