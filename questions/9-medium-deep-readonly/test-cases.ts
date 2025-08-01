@@ -16,7 +16,7 @@ type X = {
         k: 'hello'
       }
     }
-  }
+  },
 }
 
 type Expected = {
